@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataVista - Settings</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>DataVista</h2>
+
+            <nav>
+                <a href="index.html">
+                    <i class="fas fa-chart-line"></i> Dashboard
+                </a>
+
+                <a href="index.html">
+                    <i class="fas fa-chart-pie"></i> Analytics
+                </a>
+
+                <a href="index.html">
+                    <i class="fas fa-file-alt"></i> Reports
+                </a>
+
+                <a href="settings.html" class="active">
+                    <i class="fas fa-cog"></i> Settings
+                </a>
+            </nav>
+
+            <button id="logoutBtn">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="dashboard-header">
+                <h1>Settings</h1>
+                <span id="settingsUser">User</span>
+            </header>
+
+            <section class="settings-section">
+
+                <h2>Account Settings</h2>
+
+                <div class="settings-card">
+
+                    <h3>Profile Information</h3>
+
+                    <label for="settingsName">Full Name</label>
+                    <input type="text" id="settingsName">
+
+                    <label for="settingsEmail">Email Address</label>
+                    <input type="email" id="settingsEmail" disabled>
+
+                    <button id="saveSettings">Save Changes</button>
+                    <div class="theme-setting">
+    <h3>Appearance</h3>
+
+    <label for="themeSelect">Choose Dashboard Theme</label>
+
+    <select id="themeSelect">
+        <option value="light">Light Mode</option>
+        <option value="dark">Dark Mode</option>
+    </select>
+</div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

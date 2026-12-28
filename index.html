@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataVista | Analytics Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>DataVista</h2>
+
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+                <a href="#">Analytics</a>
+                <a href="#">Reports</a>
+                <a href="settings.html">Settings</a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>Dashboard Overview</h1>
+                    <p>Welcome to your DataVista analytics workspace.</p>
+                </div>
+
+                <div class="user-profile">
+                    <span id="dashboardUser">User</span>
+                </div>
+            </header>
+
+            <!-- Summary Cards -->
+            <section class="summary-cards">
+
+                <div class="summary-card">
+                    <p>Total Revenue</p>
+                    <h2 id="totalRevenue">₹0</h2>
+                    <span>Overall income</span>
+                </div>
+
+                <div class="summary-card">
+                    <p>Total Expenses</p>
+                    <h2 id="totalExpenses">₹0</h2>
+                    <span>Overall spending</span>
+                </div>
+
+                <div class="summary-card">
+                    <p>Total Profit</p>
+                   <h2 id="totalProfit">₹0</h2>
+                    <span>Net earnings</span>
+                </div>
+
+            </section>
+
+            <!-- Analytics Section -->
+            <section class="analytics-section">
+
+                <div class="section-heading">
+                    <h2>Data Analytics</h2>
+                    <p>Visual overview of your business data.</p>
+                </div>
+<!-- Advanced Analytics -->
+<section class="analytics-section">
+    <h2>Advanced Analytics</h2>
+
+    <div class="analytics-cards">
+        <div class="analytics-card">
+            <h3>Total Records</h3>
+            <p id="totalRecords">0</p>
+        </div>
+
+        <div class="analytics-card">
+            <h3>Highest Revenue Product</h3>
+            <p id="topProduct">-</p>
+        </div>
+
+        <div class="analytics-card">
+            <h3>Best Category</h3>
+            <p id="topCategory">-</p>
+        </div>
+
+        <div class="analytics-card">
+            <h3>Average Revenue</h3>
+            <p id="averageRevenue">₹0</p>
+        </div>
+
+        <div class="analytics-card">
+            <h3>Profit Percentage</h3>
+            <p id="profitPercentage">0%</p>
+        </div>
+    </div>
+</section>
+                <div class="chart-placeholder">
+
+    <h3>Revenue vs Expenses</h3>
+    <canvas id="revenueChart"></canvas>
+
+    <h3>Category-wise Revenue</h3>
+    <canvas id="categoryChart"></canvas>
+
+</div>
+
+            </section>
+
+            <!-- Upload Section -->
+            <section class="upload-section">
+
+                <h2>Upload Your Data</h2>
+                <p>Import your CSV or Excel data for analysis.</p>
+
+                <input type="file" id="fileUpload" accept=".csv,.xlsx,.xls">
+                <p id="fileName"></p>
+                <div id="dataPreview"></div>
+                <button id="exportReport">
+    <i class="fas fa-download"></i> Download Report
+</button>
+                <div class="filter-section">
+
+    <h3>Filter Data</h3>
+
+    <label for="categoryFilter">Category:</label>
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+    </select>
+
+    <label for="dateFilter">Select Date:</label>
+    <input type="date" id="dateFilter">
+
+    <button id="resetFilters">Reset Filters</button>
+
+</div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
