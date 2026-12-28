@@ -48,5 +48,8 @@ DataVista/
 DataVista helps users analyze business data through interactive charts, summary metrics, CSV uploads, and downloadable reports.
 
 ---
+## 📸 Dashboard Preview
+
+![DataVista Dashboard](DV%20screenshot.png)
 
 **Developed as a learning and portfolio project.**
